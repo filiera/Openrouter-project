@@ -1,0 +1,74 @@
+[
+  {
+    "id": "mew-199",
+    "name": "Charizard ex",
+    "set_code": "MEW",
+    "set_name": "Scarlet & Violet—151",
+    "card_number": "199/165",
+    "hp": 330,
+    "rarity": "Special Illustration Rare",
+    "regulation_mark": "G",
+    "is_standard_legal": true,
+    "aliases": ["Zard SIR 151", "Charizard SIR 151", "Zard 151"],
+    "prices_pln": {
+      "NM": 680.0,
+      "LP": 580.0,
+      "MP": 440.0,
+      "HP": 300.0
+    }
+  },
+  {
+    "id": "paf-232",
+    "name": "Mew ex",
+    "set_code": "PAF",
+    "set_name": "Paldean Fates",
+    "card_number": "232/091",
+    "hp": 180,
+    "rarity": "Special Illustration Rare",
+    "regulation_mark": "G",
+    "is_standard_legal": true,
+    "aliases": ["Bubble Mew", "Mew SIR PAF", "Mew Paldean Fates"],
+    "prices_pln": {
+      "NM": 520.0,
+      "LP": 440.0,
+      "MP": 340.0,
+      "HP": 230.0
+    }
+  },
+  {
+    "id": "paf-234",
+    "name": "Charizard ex",
+    "set_code": "PAF",
+    "set_name": "Paldean Fates",
+    "card_number": "234/091",
+    "hp": 330,
+    "rarity": "Special Illustration Rare",
+    "regulation_mark": "G",
+    "is_standard_legal": true,
+    "aliases": ["Shiny Zard SIR", "Charizard PAF SIR"],
+    "prices_pln": {
+      "NM": 590.0,
+      "LP": 500.0,
+      "MP": 385.0,
+      "HP": 265.0
+    }
+  },
+  {
+    "id": "viv-044",
+    "name": "Pikachu VMAX",
+    "set_code": "VIV",
+    "set_name": "Vivid Voltage",
+    "card_number": "044/185",
+    "hp": 310,
+    "rarity": "Holo Rare VMAX",
+    "regulation_mark": "D",
+    "is_standard_legal": false,
+    "aliases": ["Chonkachu", "Fat Pikachu VMAX"],
+    "prices_pln": {
+      "NM": 55.0,
+      "LP": 45.0,
+      "MP": 35.0,
+      "HP": 22.0
+    }
+  }
+]

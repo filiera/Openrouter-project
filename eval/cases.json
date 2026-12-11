@@ -1,0 +1,10 @@
+[
+  {
+    "id": "example-01-valid-trade",
+    "category": "valid_slang_trade",
+    "message": "Dam Zarda SIR z 151 NM za Twojego Bubble Mew z Paldean Fates NM i 150 zl doplaty.",
+    "expected_intent": "TRADE_OFFER",
+    "expected_card_ids": ["mew-199", "paf-232"],
+    "expected_needs_human_review": false
+  }
+]
